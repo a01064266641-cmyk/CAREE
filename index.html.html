@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>숨;쉼 (Sum;Shim) - 충북형 치유농업 플랫폼</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .hero-bg {
+            background-color: #f0fdf4; /* green-50 */
+            background-image: radial-gradient(#dcfce7 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        .section-title {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background-color: #16a34a; /* green-600 */
+            border-radius: 2px;
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <a href="#" class="text-2xl font-bold text-green-700 flex items-center gap-2">
+                        <i class="fa-solid fa-leaf"></i>
+                        숨;쉼
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-gray-600 hover:text-green-600 transition font-medium">소개</a>
+                    <a href="#services" class="text-gray-600 hover:text-green-600 transition font-medium">주요 서비스</a>
+                    <a href="#farmers" class="text-gray-600 hover:text-green-600 transition font-medium">농가 지원</a>
+                    <a href="#roadmap" class="text-gray-600 hover:text-green-600 transition font-medium">로드맵</a>
+                    <a href="#contact" class="px-4 py-2 bg-green-600 text-white rounded-full hover:bg-green-700 transition font-bold shadow-md">문의하기</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button outline-none">
+                        <i class="fa-solid fa-bars text-2xl text-gray-600"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu hidden md:hidden bg-white border-t p-4">
+            <a href="#about" class="block py-2 text-gray-600 hover:text-green-600">소개</a>
+            <a href="#services" class="block py-2 text-gray-600 hover:text-green-600">주요 서비스</a>
+            <a href="#farmers" class="block py-2 text-gray-600 hover:text-green-600">농가 지원</a>
+            <a href="#roadmap" class="block py-2 text-gray-600 hover:text-green-600">로드맵</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-bg pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="text-center max-w-4xl mx-auto">
+                <span class="inline-block py-1 px-3 rounded-full bg-green-100 text-green-800 text-sm font-semibold mb-6 animate-pulse">
+                    충북형 데이터 기반 치유농업 매칭 플랫폼
+                </span>
+                <h1 class="text-5xl md:text-6xl font-bold text-gray-900 leading-tight mb-6">
+                    기술(Tech)과 <span class="text-green-600">자연(Nature)</span>을 잇는<br>
+                    Care-Farm Connect 솔루션
+                </h1>
+                <p class="text-xl text-gray-600 mb-10 leading-relaxed">
+                    흩어진 바우처를 하나로 통합하고, 데이터 기반으로 소비자와 농장을 연결합니다.<br>
+                    지역에 숨을 불어넣고, 자연에서 쉼을 얻는 곳, <strong>'숨;쉼'</strong>입니다.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#services" class="px-8 py-4 bg-green-600 text-white rounded-lg hover:bg-green-700 transition font-bold text-lg shadow-lg flex items-center justify-center gap-2">
+                        서비스 알아보기 <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#about" class="px-8 py-4 bg-white text-green-700 border-2 border-green-600 rounded-lg hover:bg-green-50 transition font-bold text-lg flex items-center justify-center gap-2">
+                        플랫폼 소개
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Executive Summary (Problem & Solution) -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 section-title mb-4">Why 'Sum;Shim'?</h2>
+                <p class="text-lg text-gray-600 mt-4">지역의 문제를 해결하고 새로운 가치를 창출합니다.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- The Opportunity -->
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 card-hover">
+                    <div class="w-14 h-14 bg-red-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-triangle-exclamation text-red-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">The Opportunity (기회 & 문제)</h3>
+                    <ul class="space-y-4 text-gray-600">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-check text-red-400 mt-1 mr-3"></i>
+                            <span><strong>자원 vs 역량:</strong> 충북의 풍부한 유기농·치유농업 자원이 있지만, 농장주의 고령화 및 마케팅 역량 부족으로 사장됨.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-check text-red-400 mt-1 mr-3"></i>
+                            <span><strong>치유 수요 급증:</strong> 포스트 코로나 시대, 정신건강 치유 니즈 폭발.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-check text-red-400 mt-1 mr-3"></i>
+                            <span><strong>정보 비대칭:</strong> '믿을 수 있는 농장인가?'에 대한 불신과 신뢰할 수 있는 채널 부재.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- The Solution -->
+                <div class="bg-green-50 rounded-2xl p-8 border border-green-100 card-hover">
+                    <div class="w-14 h-14 bg-green-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-lightbulb text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">The Solution (해결책)</h3>
+                    <ul class="space-y-4 text-gray-600">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i>
+                            <span><strong>플랫폼 '숨;쉼':</strong> 흩어진 바우처 시스템을 통합하고, 데이터 기반으로 소비자와 농장을 매칭.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i>
+                            <span><strong>Dual Value:</strong> 소비자는 '검증된 힐링'을, 농가는 '경영 효율화'를 획득.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-check text-green-500 mt-1 mr-3"></i>
+                            <span><strong>구조적 해결:</strong> 단순 앱 개발이 아닌 '통합 결제 시스템'을 갖춘 솔루션.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Services -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 section-title mb-4">Core Services</h2>
+                <p class="text-lg text-gray-600 mt-4">부처별 칸막이를 없애고, 생애주기별 맞춤 치유를 제공합니다.</p>
+            </div>
+
+            <!-- Voucher Integration Diagram Concept -->
+            <div class="bg-white rounded-3xl shadow-sm p-10 mb-16">
+                <h3 class="text-2xl font-bold text-center mb-10">One-Stop 바우처 통합 결제</h3>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-8 text-center">
+                    <div class="space-y-4">
+                        <div class="bg-blue-50 p-4 rounded-lg border border-blue-100 font-semibold">보건복지부<br><span class="text-sm font-normal text-gray-500">사회복지 바우처</span></div>
+                        <div class="bg-yellow-50 p-4 rounded-lg border border-yellow-100 font-semibold">농림축산식품부<br><span class="text-sm font-normal text-gray-500">농업/귀농 지원</span></div>
+                        <div class="bg-purple-50 p-4 rounded-lg border border-purple-100 font-semibold">문화체육관광부<br><span class="text-sm font-normal text-gray-500">관광/여가 바우처</span></div>
+                    </div>
+                    
+                    <div class="hidden md:block text-gray-400 text-3xl">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                    <div class="md:hidden text-gray-400 text-3xl transform rotate-90 my-2">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+
+                    <div class="bg-green-600 text-white p-8 rounded-full w-48 h-48 flex flex-col items-center justify-center shadow-lg z-10 relative">
+                        <div class="text-3xl mb-2"><i class="fa-solid fa-fingerprint"></i></div>
+                        <div class="text-xl font-bold">숨;쉼</div>
+                        <div class="text-xs mt-1 opacity-90">Care-Farm Connect</div>
+                    </div>
+
+                    <div class="hidden md:block text-gray-400 text-3xl">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                    <div class="md:hidden text-gray-400 text-3xl transform rotate-90 my-2">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="bg-gray-50 p-4 rounded-lg border border-gray-200 w-full md:w-48">
+                            <div class="font-bold text-gray-800">Consumer</div>
+                            <div class="text-sm text-gray-500">맞춤형 매칭 &<br>간편 결제</div>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg border border-gray-200 w-full md:w-48">
+                            <div class="font-bold text-gray-800">Farmer</div>
+                            <div class="text-sm text-gray-500">마케팅 대행 &<br>경영 지원</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lifecycle Matching -->
+            <h3 class="text-2xl font-bold text-center mb-8">생애주기별 맞춤형 치유 매칭</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Pregnancy -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition text-center border-t-4 border-pink-400">
+                    <div class="w-16 h-16 mx-auto bg-pink-50 rounded-full flex items-center justify-center text-pink-500 text-2xl mb-4">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2">임산부 / 부부</h4>
+                    <p class="text-gray-600 mb-4">태교 및 정서 안정 프로그램</p>
+                    <span class="text-sm bg-pink-100 text-pink-600 px-3 py-1 rounded-full">Prenatal Care</span>
+                </div>
+
+                <!-- Youth -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition text-center border-t-4 border-blue-400">
+                    <div class="w-16 h-16 mx-auto bg-blue-50 rounded-full flex items-center justify-center text-blue-500 text-2xl mb-4">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2">청소년 / 학생</h4>
+                    <p class="text-gray-600 mb-4">인성 함양 및 교육형 체험 학습</p>
+                    <span class="text-sm bg-blue-100 text-blue-600 px-3 py-1 rounded-full">Education</span>
+                </div>
+
+                <!-- Silver -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition text-center border-t-4 border-purple-400">
+                    <div class="w-16 h-16 mx-auto bg-purple-50 rounded-full flex items-center justify-center text-purple-500 text-2xl mb-4">
+                        <i class="fa-solid fa-hands-holding-circle"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-2">실버 / 취약계층</h4>
+                    <p class="text-gray-600 mb-4">지역 복지 자원 연계 치유</p>
+                    <span class="text-sm bg-purple-100 text-purple-600 px-3 py-1 rounded-full">Welfare</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Farmer Support -->
+    <section id="farmers" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="order-2 md:order-1">
+                    <div class="relative bg-gray-100 rounded-2xl p-6 h-80 flex items-center justify-center">
+                        <!-- Conceptual Dashboard UI -->
+                        <div class="bg-white w-full max-w-sm rounded-xl shadow-xl overflow-hidden transform rotate-[-3deg] hover:rotate-0 transition duration-500">
+                            <div class="bg-green-700 px-4 py-3 flex justify-between items-center">
+                                <span class="text-white font-bold text-sm">숨;쉼 Partner</span>
+                                <i class="fa-solid fa-bars text-white/70"></i>
+                            </div>
+                            <div class="p-5">
+                                <div class="flex justify-between items-end mb-6">
+                                    <div>
+                                        <div class="text-xs text-gray-500 mb-1">이번 달 방문객</div>
+                                        <div class="text-3xl font-bold text-gray-800">1,240명 <span class="text-xs text-green-500 font-normal">▲ 12%</span></div>
+                                    </div>
+                                    <div class="text-right">
+                                        <div class="text-xs text-gray-500 mb-1">예약 확정</div>
+                                        <div class="text-lg font-bold text-blue-600">85건</div>
+                                    </div>
+                                </div>
+                                <div class="space-y-3">
+                                    <div class="h-2 bg-gray-100 rounded-full overflow-hidden">
+                                        <div class="h-full bg-green-500 w-3/4"></div>
+                                    </div>
+                                    <div class="h-2 bg-gray-100 rounded-full overflow-hidden">
+                                        <div class="h-full bg-blue-400 w-1/2"></div>
+                                    </div>
+                                    <div class="flex justify-between text-xs text-gray-400 mt-2">
+                                        <span>고객 만족도 4.8/5.0</span>
+                                        <span>리뷰 128개</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="order-1 md:order-2">
+                    <span class="text-green-600 font-bold tracking-wider uppercase mb-2 block">For Farmers</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+                        농장주는 '농업'에만 집중하세요,<br>경영은 <span class="text-green-600">'숨;쉼'</span>이 합니다
+                    </h2>
+                    <p class="text-gray-600 mb-8 text-lg">
+                        디지털 소외 계층인 농장주와 힐링이 필요한 도시민을 데이터로 연결합니다.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600 font-bold">1</div>
+                            <div>
+                                <h4 class="text-lg font-bold text-gray-900">마케팅 및 홍보 대행</h4>
+                                <p class="text-gray-600">SNS 홍보 자동화 및 플랫폼 내 상위 노출 관리로 판로 걱정 끝.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600 font-bold">2</div>
+                            <div>
+                                <h4 class="text-lg font-bold text-gray-900">서비스 품질 매뉴얼 제공</h4>
+                                <p class="text-gray-600">청결, 친절 표준 매뉴얼 배포 및 방문객 응대 교육 지원.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600 font-bold">3</div>
+                            <div>
+                                <h4 class="text-lg font-bold text-gray-900">프로그램 개발 컨설팅</h4>
+                                <p class="text-gray-600">단순 수확 체험을 넘어선 고부가가치 치유 프로그램 기획.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section id="roadmap" class="py-20 bg-green-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold section-title text-white after:bg-white mb-4">성장 로드맵</h2>
+                <p class="text-green-200 mt-4">검증에서 확산까지, 단계별 성장 전략</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 text-center relative">
+                <!-- Connecting Line (Desktop) -->
+                <div class="hidden md:block absolute top-12 left-0 w-full h-1 bg-green-700 z-0"></div>
+
+                <!-- Phase 1 -->
+                <div class="relative z-10">
+                    <div class="w-24 h-24 bg-green-800 border-4 border-green-400 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold shadow-lg">
+                        1
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-green-300">Phase 1: Pilot</h3>
+                    <h4 class="text-lg font-semibold mb-4">기반 구축 및 시범 운영</h4>
+                    <p class="text-green-100 text-sm px-4">
+                        • 충북 특정 시·군(예: 괴산군) 시범 서비스<br>
+                        • 핵심 거점 농장 확보<br>
+                        • 서비스 매뉴얼 표준화
+                    </p>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="relative z-10">
+                    <div class="w-24 h-24 bg-green-800 border-4 border-green-400 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold shadow-lg">
+                        2
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-green-300">Phase 2: Integration</h3>
+                    <h4 class="text-lg font-semibold mb-4">바우처 통합 및 고도화</h4>
+                    <p class="text-green-100 text-sm px-4">
+                        • 지자체 협력 바우처 통합 결제 연동<br>
+                        • 사용자 데이터 분석<br>
+                        • 매칭 알고리즘 정교화
+                    </p>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="relative z-10">
+                    <div class="w-24 h-24 bg-green-800 border-4 border-green-400 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold shadow-lg">
+                        3
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-green-300">Phase 3: Expansion</h3>
+                    <h4 class="text-lg font-semibold mb-4">전역 확산 및 모델 확장</h4>
+                    <p class="text-green-100 text-sm px-4">
+                        • 충북 전역 서비스 확대<br>
+                        • 치유 데이터 비즈니스 확장<br>
+                        • 전국 모델 확산 준비
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900">기대 효과</h2>
+                <p class="text-gray-600 mt-2">지역과 사람이 함께 살아나는 충북을 만듭니다.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-yellow-500">
+                    <h3 class="text-xl font-bold mb-3 flex items-center"><i class="fa-solid fa-coins text-yellow-500 mr-2"></i> 경제적 효과</h3>
+                    <p class="text-gray-600">농가 소득 증대 및 판로 다각화, 로컬 가이드 등 신규 일자리 창출.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-green-500">
+                    <h3 class="text-xl font-bold mb-3 flex items-center"><i class="fa-solid fa-users text-green-500 mr-2"></i> 사회적 효과</h3>
+                    <p class="text-gray-600">도민 정신건강 증진, 소외계층의 문화/치유 향유 권리 보장.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-blue-500">
+                    <h3 class="text-xl font-bold mb-3 flex items-center"><i class="fa-solid fa-graduation-cap text-blue-500 mr-2"></i> 학술적 효과</h3>
+                    <p class="text-gray-600">치유농업 성공 사례 구축 및 Bio-MOT 융합 모델 검증.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-leaf text-green-500"></i> 숨;쉼 (Sum;Shim)
+                    </h3>
+                    <p class="text-gray-400 mb-4">
+                        충북형 데이터 기반 치유농업 매칭 및 경영지원 플랫폼.<br>
+                        지역 혁신과 대학-지역 상생 프로젝트 최적화 모델.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fa-brands fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fa-brands fa-youtube fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="text-right md:text-right text-left">
+                    <h4 class="text-lg font-bold mb-4">Contact Info</h4>
+                    <p class="text-gray-400 mb-2"><i class="fa-solid fa-user mr-2"></i>대표: 박신옥 (Bio-MOT 박사수료)</p>
+                    <p class="text-gray-400 mb-2"><i class="fa-solid fa-envelope mr-2"></i>contact@sumshim.kr</p>
+                    <p class="text-gray-400"><i class="fa-solid fa-location-dot mr-2"></i>충청북도 청주시 충북대학교</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-500">
+                &copy; 2026 Sum;Shim Project. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const btn = document.querySelector('button.mobile-menu-button');
+        const menu = document.querySelector('.mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                // Close mobile menu if open
+                if (!menu.classList.contains('hidden')) {
+                    menu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
